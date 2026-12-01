@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Resultados das execuções (regeneráveis pelos scripts rodar_*.sh)
+resultados_*/
+
+# Logs e saídas temporárias
+log_*.txt
+*.log
+*.g6
+
+# Lixo de sistema e editores
+*:Zone.Identifier
+.DS_Store
+.vscode/
+.idea/
+*.swp

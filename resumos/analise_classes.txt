@@ -1,0 +1,44 @@
+classe     configuração      n  execuções  início ótimo  T_SA = is  distância média  descida média  fração média  com T  T_SA = T  tempo/exec (s)
+---------  ---------------  --  ---------  ------------  ---------  ---------------  -------------  ------------  -----  --------  --------------
+bipartido  T0_2_alpha_0.95  15        300         76.0%     100.0%             1.12           1.12         1.000   100%   100.00%           0.002
+bipartido  T0_2_alpha_0.95  30        300         65.0%     100.0%             1.34           1.34         1.000   100%   100.00%           0.021
+bipartido  T0_2_alpha_0.95  50        300         75.0%     100.0%             1.84           1.84         1.000   100%   100.00%           0.093
+bipartido  T0_2_alpha_0.99  15        300         76.0%     100.0%             1.12           1.12         1.000   100%   100.00%           0.002
+bipartido  T0_2_alpha_0.99  30        300         65.0%     100.0%             1.34           1.34         1.000   100%   100.00%           0.057
+bipartido  T0_2_alpha_0.99  50        300         75.0%     100.0%             1.84           1.84         1.000   100%   100.00%           0.329
+bipartido  busca_local      15        300         76.0%     100.0%             1.12           1.12         1.000   100%   100.00%           0.001
+bipartido  busca_local      30        300         65.0%     100.0%             1.34           1.34         1.000   100%   100.00%           0.002
+bipartido  busca_local      50        300         75.0%     100.0%             1.84           1.84         1.000   100%   100.00%           0.005
+cografo    T0_2_alpha_0.95  15        300          0.0%      78.0%             9.82           9.58         0.980     0%         -           0.075
+cografo    T0_2_alpha_0.95  30        300          0.0%      69.0%            23.46          23.11         0.987     0%         -           0.939
+cografo    T0_2_alpha_0.95  50        300          0.0%      51.7%            41.22          40.51         0.985     0%         -           6.679
+cografo    T0_2_alpha_0.99  15        300          0.0%      79.7%             9.82           9.60         0.982     0%         -           0.328
+cografo    T0_2_alpha_0.99  30        300          0.0%      78.3%            23.46          23.24         0.992     0%         -           3.574
+cografo    T0_2_alpha_0.99  50        300          0.0%      67.7%            41.22          40.79         0.991     0%         -          25.866
+cografo    busca_local      15        300          0.0%      71.0%             9.82           9.49         0.972     0%         -           0.080
+cografo    busca_local      30        300          0.0%      56.7%            23.46          22.88         0.978     0%         -           0.663
+cografo    busca_local      50        300          0.0%      44.0%            41.22          40.25         0.979     0%         -           3.036
+cordal     T0_2_alpha_0.95  15        300          0.0%     100.0%             4.19           4.19         1.000     0%         -           0.003
+cordal     T0_2_alpha_0.95  30        300          0.0%     100.0%             5.64           5.64         1.000     0%         -           0.010
+cordal     T0_2_alpha_0.95  50        300          0.0%     100.0%             7.86           7.86         1.000     0%         -           0.031
+cordal     T0_2_alpha_0.99  15        300          0.0%     100.0%             4.19           4.19         1.000     0%         -           0.003
+cordal     T0_2_alpha_0.99  30        300          0.0%     100.0%             5.64           5.64         1.000     0%         -           0.010
+cordal     T0_2_alpha_0.99  50        300          0.0%     100.0%             7.86           7.86         1.000     0%         -           0.033
+cordal     busca_local      15        300          0.0%      99.3%             4.19           4.18         0.999     0%         -           0.005
+cordal     busca_local      30        300          0.0%      99.3%             5.64           5.63         0.999     0%         -           0.014
+cordal     busca_local      50        300          0.0%      99.0%             7.86           7.85         0.999     0%         -           0.040
+threshold  T0_2_alpha_0.95  15        300          0.0%     100.0%             7.22           7.22         1.000   100%   100.00%           0.010
+threshold  T0_2_alpha_0.95  30        300          0.0%     100.0%            14.56          14.56         1.000   100%   100.00%           0.087
+threshold  T0_2_alpha_0.95  50        300          0.0%     100.0%            24.83          24.83         1.000   100%   100.00%           0.455
+threshold  T0_2_alpha_0.99  15        300          0.0%     100.0%             7.22           7.22         1.000   100%   100.00%           0.010
+threshold  T0_2_alpha_0.99  30        300          0.0%     100.0%            14.56          14.56         1.000   100%   100.00%           0.094
+threshold  T0_2_alpha_0.99  50        300          0.0%     100.0%            24.83          24.83         1.000   100%   100.00%           0.530
+threshold  busca_local      15        300          0.0%     100.0%             7.22           7.22         1.000   100%   100.00%           0.010
+threshold  busca_local      30        300          0.0%      99.7%            14.56          14.56         1.000   100%    99.67%           0.084
+threshold  busca_local      50        300          0.0%      99.7%            24.83          24.83         1.000   100%    99.67%           0.434
+
+início ótimo    = % de execuções em que a coloração gulosa já usa is(G) tesselações
+distância média = k_inicial - is(G), nas execuções sem início ótimo
+descida média   = k_inicial - T_SA, nas mesmas execuções
+fração média    = descida / distância (1 = chegou a is(G), 0 = não saiu do lugar)
+com T           = % de execuções em grafos com T(G) de referência; T_SA = T é medido só nelas
